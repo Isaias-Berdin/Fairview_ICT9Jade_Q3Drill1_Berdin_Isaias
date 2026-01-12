@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Drill1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body{
+            text-align: center;
+            background-color: azure;
+        }
+        h1{
+            color: rgb(2, 38, 38);
+            background-color: aquamarine;
+            border-radius: 40px;
+        }
+        #firsthead {
+			background-color: rgb(172, 252, 244);
+			padding: 10px;
+
+			outline: 5px ;
+			outline-offset: 5px;
+
+			border-style: solid;
+			border-width: 5px;
+			border-color: teal;
+		}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="fst-italic" id="firsthead">SIMPLE CALCULATOR</h1>
+    </div>
+    <p id="firstresult1">Click the <i>Reveal Answer</i> button below to reveal the answer to the product of <b>15</b> and <b>5!</b> Try it out!</p>
+    
+
+     <button type="button" onclick="document.getElementById('firstresult1').innerHTML=answer;">Reveal Answer</button>
+
+    <script>
+       var $firsthead = "Simple Calculator";
+       var x = 15;
+       var y = 5;
+       var answer = x*y;
+    </script>
+
+</body>
+</html>
